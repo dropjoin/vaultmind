@@ -18,6 +18,8 @@ interactive payment check that runs the same deterministic policy
 mirror, prompt-injection guardrail and checker governance as the CLI,
 per-role Otari budgets, and a session audit trail you can export.
 
+**Submission status:** DoraHacks BUIDL 50926, submitted and live.
+
 ## The idea
 
 AgentVault (the parent project) is a Solidity vault on Arbitrum that
@@ -140,6 +142,8 @@ configured.
   key obtained as a runtime surrogate from the credential store; the
   key never touches disk.
 - `docs/evidence/` — raw outputs of the 2026-11-04 live run.
+- `console/` — static source for the live console above
+  (`index.html` plus its image assets).
 - `docs/OTARI_FEATURES.md` — the Otari features table for the submission.
 - `NOTES.md` — genuine Otari docs friction found while building (the
   raw material for the feedback deliverable).
@@ -161,22 +165,18 @@ configured.
    real friction in `NOTES.md`:
    https://github.com/mozilla-ai/otari/issues/2898 (the base-URL and
    key-prefix doc mismatches).
-6. **Demo video (3–5 min)** — outline in the scoring plan: live vault
-   state → in-policy PASS → over-cap REJECT → poisoned memo blocked →
-   budget downgrade + failover → per-role usage costs. *(Link added
-   when recorded; per the builder's rule, the user uploads videos
-   himself.)*
-7. **Feedback** — written answers drafted from `NOTES.md`; screen
-   recording to follow the same material. Only friction actually hit
+6. **Demo video (3:36)** — https://youtu.be/9T6NqBCcBoo
+7. **Feedback** — `structured-feedback.md`. Only friction actually hit
    while building is claimed.
 
 ## Deadline discipline
 
-Submission deadline is **11 Nov 2026, 22:59 UTC** (the DoraHacks event
-window). A later date shown in one dashboard field (3 Dec) is treated
-as a platform artifact, not an extension — see the scoring plan's
-deadline analysis in the build notes.
+The DoraHacks submission deadline was **11 Nov 2026, 22:59 UTC** (the
+event window); VaultMind was submitted as BUIDL 50926. A later date
+shown in one dashboard field (3 Dec) was treated as a platform
+artifact, not an extension — see the scoring plan's deadline analysis
+in the build notes.
 
 ## License
 
-MIT.
+MIT — see [LICENSE](LICENSE).

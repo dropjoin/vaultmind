@@ -8,3 +8,15 @@ data/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Local submission pack (paste-ready, contains contact details)
+buidl-submission-pack.md
+
+# Generated media and build artifacts (public copies live on YouTube / the live console)
+demo/build/
+demo/*.mp4
+promo/
+console/deploy/
+console/shot-*.png
+node_modules/
+*.log
